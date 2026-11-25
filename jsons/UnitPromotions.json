@@ -1,93 +1,72 @@
 [
     {
-        "name": "Cartographer",
-        "prerequisites": ["Scouting I"],
+        "name": "Explorer I",
         "uniques": [
-            "Gain [2] [Science] <(modified by game speed)> <upon discovering a [Coast] tile>",
-            "Gain [2] [Science] <(modified by game speed)> <upon discovering a [Mountain] tile>",
-            "Gain [15] [Culture] <(modified by game speed)> <upon discovering a Natural Wonder>"
+            "Double movement <in [Grass] tiles>",
+            "Double movement <in [Plain] tiles>",
+            "No movement cost to pillage"
         ],
         "unitTypes": ["Scout"]
     },
     {
-        "name": "Spotter I",
-        "prerequisites": ["Scouting II"],
+        "name": "Explorer II",
+        "prerequisites": ["Explorer I"],
         "uniques": [
-            "[+10]% Strength bonus for [Ranged] units within [2] tiles",
-            "[+10]% Strength bonus for [Siege] units within [2] tiles"
+            "[+25]% Strength <when defending> <in [River] tiles>",
+            "Double movement <in [River] tiles>",
+            "Eliminates combat penalty for attacking over a river",
         ],
         "unitTypes": ["Scout"]
     },
     {
-        "name": "Spotter II",
-        "prerequisites": ["Spotter I"],
+        "name": "Explorer III",
+        "prerequisites": ["Explorer II"],
         "uniques": [
-            "Can see invisible [Land] units",
-            "[+10]% Strength bonus for [Ranged] units within [2] tiles",
-            "[+10]% Strength bonus for [Siege] units within [2] tiles"
-        ],
-        "unitTypes": ["Scout"]
-    },
-    {
-        "name": "Forester",
-        "prerequisites": ["Survivalism I"],
-        "uniques": [
-            "[+1] Movement <in [Forest] tiles>",
-            "[+1] Movement <in [Jungle] tiles>",
-            "[+15]% Strength <in [Forest] tiles>",
-            "[+15]% Strength <in [Jungle] tiles>"
-        ],
-        "unitTypes": ["Scout"]
-    },
-    {
-        "name": "Mountaineer",
-        "prerequisites": ["Survivalism I"],
-        "uniques": [
-            "[+1] Sight <in [Hill] tiles>",
-            "[+1] Movement <in [Hill] tiles>",
-            "[+15]% Strength <in [Hill] tiles>"
-        ],
-        "unitTypes": ["Scout"]
-    },
-    {
-        "name": "Nomad",
-        "prerequisites": ["Survivalism I"],
-        "uniques": [
-            "[+1] Movement <in [Desert] tiles>",
-            "[+1] Movement <in [Tundra] tiles>",
-            "[+1] Movement <in [Snow] tiles>",
-            "[+15]% Strength <in [Desert] tiles>",
-            "[+15]% Strength <in [Tundra] tiles>",
-            "[+15]% Strength <in [Snow] tiles>"
-        ],
-        "unitTypes": ["Scout"]
-    },
-    {
-        "name": "Mariner",
-        "prerequisites": ["Survivalism I"],
-        "uniques": [
+            "[+50]% Strength <when defending> <in [Coast] tiles>",
+            "[+50]% Strength <when defending> <in [Lakes] tiles>",
             "[0] Movement point cost to embark",
             "[0] Movement point cost to disembark",
-            "Eliminates combat penalty for attacking over a river",
             "Eliminates combat penalty for attacking across a coast"
         ],
         "unitTypes": ["Scout"]
-    },    
+    },
     {
-        "name": "Trailblazer",
-        "prerequisites": ["Survivalism I"],
+        "name": "Trailblazer I",
+        "prerequisites": ["Survivalism I", "Scouting I", "Explorer I"],
         "uniques": [
-            "Can build [All Road] improvements on tiles",
-            "[+100]% construction time for [All Road] improvements"
+            "[+15]% Strength <in [Rough terrain] tiles>",
+            "Double movement <in [Hill] tiles>",
+            "[+1] Movement",
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Trailblazer II",
+        "prerequisites": ["Trailblazer I"],
+        "uniques": [
+            "[+15]% Strength <in [Rough terrain] tiles>"
+            "Double movement <in [Forest] tiles>",
+            "Can move after attacking",
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Trailblazer III",
+        "prerequisites": ["Trailblazer II"],
+        "uniques": [
+            "[+15]% Strength <in [Rough terrain] tiles>",
+            "Double movement <in [Jungle] tiles>",
+            "Ignores Zone of Control"
         ],
         "unitTypes": ["Scout"]
     },
     {
         "name": "Outrider I",
-        "prerequisites": ["Survivalism II"],
+        "prerequisites": ["Survivalism II", "Trailblazer I", "Explorer II", "Scouting II"],
         "uniques": [
-            "[+25]% Strength <in [Foreign Land] tiles>",
-            "No movement cost to pillage"
+            "[+50]% Strength <in [Marsh] tiles>",
+            "Double movement <in [Marsh] tiles>",
+             "[Target Unit] gains the [Bogged Down] status for [1] turn(s) <upon damaging a [Military] unit> <with [50]% chance>"
         ],
         "unitTypes": ["Scout"]
     },
@@ -95,8 +74,9 @@
         "name": "Outrider II",
         "prerequisites": ["Outrider I"],
         "uniques": [
-            "Can move after attacking",
-            "Ignores Zone of Control"
+            "[+50]% Strength <in [Desert] tiles>",
+            "Double movement <in [Desert] tiles>",
+             "[Target Unit] gains the [Blinded] status for [1] turn(s) <upon damaging a [Military] unit> <with [25]% chance>"
         ],
         "unitTypes": ["Scout"]
     },
@@ -104,14 +84,34 @@
         "name": "Outrider III",
         "prerequisites": ["Outrider II"],
         "uniques": [
-            "[-15]% Strength for enemy [Military] units in adjacent [All] tiles",
-            "[+15]% to Flank Attack bonuses"
+            "[+50]% Strength <in [Tundra] tiles>",
+            "[+50]% Strength <in [Snow] tiles>",
+            "Double movement <in [Tundra] tiles>",
+            "Double movement <in [Snow] tiles>",
+            "[1] additional attacks per turn",
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Spotter I",
+        "prerequisites": ["Outrider I", "Survivalism III", "Scouting III", "Trailblazer II", "Explorer III"],
+        "uniques": [
+            "Can see invisible [Land] units",
+            "[-15]% Strength for enemy [{Land} {Military}] units in adjacent [All] tiles",
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Spotter II",
+        "prerequisites": ["Spotter I"],
+        "uniques": [
+            "[-30]% Strength for enemy [{Land} {Military}] units in adjacent [All] tiles",
         ],
         "unitTypes": ["Scout"]
     },
     {
         "name": "Ghost",
-        "prerequisites": ["Outrider II"],
+        "prerequisites": ["Outrider II", "Trailblazer III"],
         "uniques": [
             "May enter foreign tiles without open borders",
             "Invisible to others <in [Rough terrain] tiles>",
@@ -119,5 +119,21 @@
             "Invisible to others <in [pillaged] tiles>"
         ],
         "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Bogged Down",
+        "uniques": [
+            "Unavailable",
+            "[-15]% Strength",
+            "[1] Movement"
+        ]
+    },
+    {
+        "name": "Blinded",
+        "uniques": [
+            "Unavailable",
+            "[-30]% Strength",
+            "No Sight"
+        ]
     },
 ]

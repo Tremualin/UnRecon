@@ -55,7 +55,7 @@
     {
         "name": "Commando",
         "unitType": "Scout",
-        "movement": 3,
+        "movement": 4,
         "strength": 34,
         "rangedStrength": 40,
         "range": 1,

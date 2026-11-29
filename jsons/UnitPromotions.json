@@ -24,8 +24,8 @@
         "uniques": [
             "[+50]% Strength <when defending> <in [Coast] tiles>",
             "[+50]% Strength <when defending> <in [Lakes] tiles>",
-            "[0] Movement point cost to embark",
-            "[0] Movement point cost to disembark",
+            "Double movement <in [Coast] tiles>",
+            "Double movement <in [Lake] tiles>",
             "Eliminates combat penalty for attacking across a coast"
         ],
         "unitTypes": ["Scout"]

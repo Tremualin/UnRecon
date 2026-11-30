@@ -14,7 +14,7 @@
         "uniques": [
             "[+25]% Strength <when defending> <in [River] tiles>",
             "Double movement <in [River] tiles>",
-            "Eliminates combat penalty for attacking over a river",
+            "Eliminates combat penalty for attacking over a river"
         ],
         "unitTypes": ["Scout"]
     },
@@ -25,7 +25,7 @@
             "[+50]% Strength <when defending> <in [Coast] tiles>",
             "[+50]% Strength <when defending> <in [Lakes] tiles>",
             "Double movement <in [Coast] tiles>",
-            "Double movement <in [Lake] tiles>",
+            "Double movement <in [Lakes] tiles>",
             "Eliminates combat penalty for attacking across a coast"
         ],
         "unitTypes": ["Scout"]
@@ -36,7 +36,7 @@
         "uniques": [
             "[+15]% Strength <in [Rough terrain] tiles>",
             "Double movement <in [Hill] tiles>",
-            "[+1] Movement",
+            "[+1] Movement"
         ],
         "unitTypes": ["Scout"]
     },
@@ -44,9 +44,9 @@
         "name": "Trailblazer II",
         "prerequisites": ["Trailblazer I"],
         "uniques": [
-            "[+15]% Strength <in [Rough terrain] tiles>"
+            "[+15]% Strength <in [Rough terrain] tiles>",
             "Double movement <in [Forest] tiles>",
-            "Can move after attacking",
+            "Can move after attacking"
         ],
         "unitTypes": ["Scout"]
     },
@@ -88,7 +88,7 @@
             "[+50]% Strength <in [Snow] tiles>",
             "Double movement <in [Tundra] tiles>",
             "Double movement <in [Snow] tiles>",
-            "[1] additional attacks per turn",
+            "[1] additional attacks per turn"
         ],
         "unitTypes": ["Scout"]
     },
@@ -97,7 +97,7 @@
         "prerequisites": ["Outrider I", "Survivalism III", "Scouting III", "Trailblazer II", "Explorer III"],
         "uniques": [
             "Can see invisible [Land] units",
-            "[-15]% Strength for enemy [{Land} {Military}] units in adjacent [All] tiles",
+            "[-15]% Strength for enemy [{Land} {Military}] units in adjacent [All] tiles"
         ],
         "unitTypes": ["Scout"]
     },
@@ -105,7 +105,7 @@
         "name": "Spotter II",
         "prerequisites": ["Spotter I"],
         "uniques": [
-            "[-30]% Strength for enemy [{Land} {Military}] units in adjacent [All] tiles",
+            "[-30]% Strength for enemy [{Land} {Military}] units in adjacent [All] tiles"
         ],
         "unitTypes": ["Scout"]
     },
@@ -125,7 +125,7 @@
         "uniques": [
             "Unavailable",
             "[-15]% Strength",
-            "[1] Movement"
+            "[-2] Movement"
         ]
     },
     {
@@ -133,7 +133,7 @@
         "uniques": [
             "Unavailable",
             "[-30]% Strength",
-            "No Sight"
+            "[-10] Sight"
         ]
     },
 ]

@@ -7,6 +7,8 @@
             "Ignores terrain cost",
             "Can move immediately once bought",
             // End Early Game Survival Boost
+            // No barbarian Scouts
+            "Never appears as a Barbarian unit",
             // Begin XP Boost when exploring
             "[This Unit] gains [10] XP <upon discovering a Natural Wonder>",
             "[This Unit] gains [5] XP <upon discovering a [Ancient ruins] tile>",

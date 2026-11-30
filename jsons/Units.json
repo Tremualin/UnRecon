@@ -77,8 +77,7 @@
         "obsoleteTech": "Nanotechnology",
         "upgradesTo": "Operative",
         "uniques": [
-            "May Paradrop to [Land] tiles up to [9] tiles away <in [{Friendly} {Land}] tiles>",
-            "Never appears as a Barbarian unit",
+            "May Paradrop to [Land] tiles up to [9] tiles away"
         ],
         "attackSound": "shot"
     },
@@ -92,11 +91,10 @@
         "cost": 400,
         "requiredTech": "Nanotechnology",
         "uniques": [
-            "May Paradrop to [Land] tiles up to [40] tiles away <in [{Friendly} {Land}] tiles>",
-            "Never appears as a Barbarian unit",
+            "May Paradrop to [Land] tiles up to [40] tiles away"
         ],
         "attackSound": "shot"
-    }
+    },
     // Unique units
     {
         "name": "Apedemaks Bow",

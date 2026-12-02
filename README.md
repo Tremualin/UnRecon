@@ -16,3 +16,5 @@ Trailblazer 2-4: Improves rough terrain fighting, Double movement in Hills, Fore
 Outrider 3-5: Heavily improves strength in Marsh, Desert, Tundra and Snow. Adds a chance to the unit's attack to apply unit status effects (Bogged Down, Blinded) to the attacked enemy, and +1 attack.
 Spotter 4-5: Reduces strength of enemy adjacent units, and can reveal invisible land units.  
 Ghost: Become invisible in rough terrain, improvements and pillaged tiles. Enter foreign tiles without open borders.
+
+Also: Removed crudely drawn maps from ancient ruins, since they spoil the XP gaining ability of Scouts.

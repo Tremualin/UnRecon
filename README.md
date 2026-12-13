@@ -1,20 +1,39 @@
 # UnRecon
+Innate abilities, upgrade path and new promotions for Scouts.
 
-A mod that adds an upgrade path for Scouts and new promotions to make things more interesting.
-
-Innate abilities: : Gain xp when discovering resources (bonus < luxury < strategic), ancient ruins, natural wonders, and when ending their turn in hostile territory. 
-Transfer movement to civilian units.
-Ignore terrain costs.
+Innate abilities:
+-> Ignore terrain costs.
+-> Transfer movement to civilian units.
+-> Gain xp when discovering resources (bonus < luxury < strategic), ancient ruins and natural wonders.
+-> Gain xp when ending their turn in hostile territory. 
+-> Can be Landlocked to prevent automatic embark while exploring.
 
 Upgrades:
-Scout --> Javelin (Bronze Working, Gains Ranged Attack) --> Skirmisher (Machinery, Gains +1 Movement) --> Ranger (Rifling) --> Commando (Flight, Gains +1 Movement) --> Infiltrator (Radar, Gains Paradrop) --> Operative (Nanotechnology, Better Paradrop)
-Bonuses gained from the promotion path are kept for the upgraded version of the unit.
+-> Javelin (Bronze Working, Ranged Attack) 
+-> Skirmisher (Machinery, Ranged Attack, +1 Movement) 
+-> Ranger (Rifling, Ranged Attack, +1 Movement) 
+-> Commando (Flight, Ranged Attack, +2 Movement) 
+-> Infiltrator (Radar, Ranged Attack, +2 Movement, Paradrop) 
+-> Operative (Nanotechnology, Ranged Attack, +2 Movement, Long Range Paradrop) 
 
 Promotions (tiers):
-Explorer 1-3: Double movement in Grass/Plains, Rivers, Coast/Lakes. Removes penalties from attacking from River and Coast, and improves embarked defense.
-Trailblazer 2-4: Improves rough terrain fighting, Double movement in Hills, Forest, Jungle. Allows movement after attacking and ignoring of zone of control.
-Outrider 3-5: Heavily improves strength in Marsh, Desert, Tundra and Snow. Adds a chance to the unit's attack to apply unit status effects (Bogged Down, Blinded) to the attacked enemy, and +1 attack.
-Spotter 4-5: Reduces strength of enemy adjacent units, and can reveal invisible land units.  
-Ghost: Become invisible in rough terrain, improvements and pillaged tiles. Enter foreign tiles without open borders.
+-> Explorer (1-3): 
+--> +2 Movement in Grassland/Plains, +25% Strength in Open Terrain 
+--> +2 Movement in Rivers, +25 Strength in Rivers, no combat penalty in Rivers
+--> +2 Movement in Coastal tiles. +1 Sight in Coastal tiles. No combat penalty when attacking from a Coast.
+-> Trailblazer (2-4): 
+--> +15% Strenghh in Rough terrain, +2 Movement in Hills, +1 Sight in Hills, 
+--> +15% Strenghh in Rough terrain, +2 Movement in Forest, Can move after attacking
+--> +15% Strenghh in Rough terrain, +2 Movement in Jungle, No movement cost to pillage, Ignores zone of control
+->Outrider (3-5): 
+--> +%50 Strength in Marsh, +2 Movement in Marsh, 50% chance to Bog Down (-15% Strength and -2 Movement) enemy units when attacking. 
+--> +50% Strength in Desert, +2 Movement in Desert, 25% chance to Blind (-30% Strength, -10 Sight) enemy units when attacking
+--> +50 % Strength in Tundra/Snow, +2 Movement in Tundra/Snow, +1 Attack
+-> Spotter (4-5):
+--> Can see invisible land units, -15% Strength to adjacent enemy land units
+--> -30% Strength to adjacent enemy land units
+-> Ghost
+--> May enter foreign tiles without open borders, invisible in rough terrain, improvements and pillaged tiles
 
-Also: Removed crudely drawn maps from ancient ruins, since they spoil the XP gaining ability of Scouts.
+Additional changes:
+Removed crudely drawn maps from ancient ruins, since they spoil the XP gaining ability of Scouts.

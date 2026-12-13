@@ -4,7 +4,7 @@
         "uniques": [
             "[+2] Movement <in [Grassland] tiles>",
             "[+2] Movement <in [Plains] tiles>",
-            "[+25]% Strength <when defending> <in [Open terrain] tiles>",
+            "[+15]% Strength <when defending> <in [Open terrain] tiles>",
         ],
         "unitTypes": ["Scout"]
     },
@@ -13,7 +13,7 @@
         "prerequisites": ["Explorer I"],
         "uniques": [
             "[+2] Movement <in [River] tiles>",
-            "[+25]% Strength <when defending> <in [River] tiles>",
+            "[+15]% Strength <when defending> <in [River] tiles>",
             "Eliminates combat penalty for attacking over a river"
         ],
         "unitTypes": ["Scout"]
@@ -22,9 +22,9 @@
         "name": "Explorer III",
         "prerequisites": ["Explorer II"],
         "uniques": [
-            "[+2] Sight <in [Coastal] tiles>",
+            "[+1] Sight <in [Coastal] tiles>",
             "[+2] Movement <in [Coastal] tiles>",
-            "[+25]% Strength <when defending> <in [Coastal] tiles>",
+            "[+15]% Strength <when defending> <in [Coastal] tiles>",
             "Eliminates combat penalty for attacking across a coast"
         ],
         "unitTypes": ["Scout"]
@@ -35,8 +35,7 @@
         "uniques": [
             "[+15]% Strength <in [Rough terrain] tiles>",
             "[+2] Movement <in [Hill] tiles>",
-            "[+1] Sight <in [Hill] tiles>",
-            "No movement cost to pillage"
+            "[+1] Sight <in [Hill] tiles>"
         ],
         "unitTypes": ["Scout"]
     },
@@ -45,7 +44,7 @@
         "prerequisites": ["Trailblazer I"],
         "uniques": [
             "[+15]% Strength <in [Rough terrain] tiles>",
-            "[+2] Movement <in [Forest] tiles>"
+            "[+2] Movement <in [Forest] tiles>",
             "Can move after attacking"
         ],
         "unitTypes": ["Scout"]
@@ -55,7 +54,8 @@
         "prerequisites": ["Trailblazer II"],
         "uniques": [
             "[+15]% Strength <in [Rough terrain] tiles>",
-            "[+2] Movement <in [Jungle] tiles>"
+            "[+2] Movement <in [Jungle] tiles>",
+            "No movement cost to pillage",
             "Ignores Zone of Control"
         ],
         "unitTypes": ["Scout"]

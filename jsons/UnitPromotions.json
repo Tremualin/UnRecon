@@ -2,9 +2,9 @@
     {
         "name": "Explorer I",
         "uniques": [
-            "Double movement <in [Grass] tiles>",
-            "Double movement <in [Plain] tiles>",
-            "No movement cost to pillage"
+            "[+2] Movement <in [Grassland] tiles>",
+            "[+2] Movement <in [Plains] tiles>",
+            "[+25]% Strength <when defending> <in [Open terrain] tiles>",
         ],
         "unitTypes": ["Scout"]
     },
@@ -12,8 +12,8 @@
         "name": "Explorer II",
         "prerequisites": ["Explorer I"],
         "uniques": [
+            "[+2] Movement <in [River] tiles>",
             "[+25]% Strength <when defending> <in [River] tiles>",
-            "Double movement <in [River] tiles>",
             "Eliminates combat penalty for attacking over a river"
         ],
         "unitTypes": ["Scout"]
@@ -22,10 +22,9 @@
         "name": "Explorer III",
         "prerequisites": ["Explorer II"],
         "uniques": [
-            "[+50]% Strength <when defending> <in [Coast] tiles>",
-            "[+50]% Strength <when defending> <in [Lakes] tiles>",
-            "Double movement <in [Coast] tiles>",
-            "Double movement <in [Lakes] tiles>",
+            "[+2] Sight <in [Coastal] tiles>",
+            "[+2] Movement <in [Coastal] tiles>",
+            "[+25]% Strength <when defending> <in [Coastal] tiles>",
             "Eliminates combat penalty for attacking across a coast"
         ],
         "unitTypes": ["Scout"]
@@ -35,8 +34,9 @@
         "prerequisites": ["Survivalism I", "Scouting I", "Explorer I"],
         "uniques": [
             "[+15]% Strength <in [Rough terrain] tiles>",
-            "Double movement <in [Hill] tiles>",
-            "[+1] Movement"
+            "[+2] Movement <in [Hill] tiles>",
+            "[+1] Sight <in [Hill] tiles>",
+            "No movement cost to pillage"
         ],
         "unitTypes": ["Scout"]
     },
@@ -45,7 +45,7 @@
         "prerequisites": ["Trailblazer I"],
         "uniques": [
             "[+15]% Strength <in [Rough terrain] tiles>",
-            "Double movement <in [Forest] tiles>",
+            "[+2] Movement <in [Forest] tiles>"
             "Can move after attacking"
         ],
         "unitTypes": ["Scout"]
@@ -55,7 +55,7 @@
         "prerequisites": ["Trailblazer II"],
         "uniques": [
             "[+15]% Strength <in [Rough terrain] tiles>",
-            "Double movement <in [Jungle] tiles>",
+            "[+2] Movement <in [Jungle] tiles>"
             "Ignores Zone of Control"
         ],
         "unitTypes": ["Scout"]
@@ -65,7 +65,7 @@
         "prerequisites": ["Survivalism II", "Trailblazer I", "Explorer II", "Scouting II"],
         "uniques": [
             "[+50]% Strength <in [Marsh] tiles>",
-            "Double movement <in [Marsh] tiles>",
+            "[+2] Movement <in [Marsh] tiles>"
              "[Target Unit] gains the [Bogged Down] status for [1] turn(s) <upon damaging a [Military] unit> <with [50]% chance>"
         ],
         "unitTypes": ["Scout"]
@@ -75,7 +75,7 @@
         "prerequisites": ["Outrider I"],
         "uniques": [
             "[+50]% Strength <in [Desert] tiles>",
-            "Double movement <in [Desert] tiles>",
+            "[+2] Movement <in [Desert] tiles>"
              "[Target Unit] gains the [Blinded] status for [1] turn(s) <upon damaging a [Military] unit> <with [25]% chance>"
         ],
         "unitTypes": ["Scout"]
@@ -86,8 +86,8 @@
         "uniques": [
             "[+50]% Strength <in [Tundra] tiles>",
             "[+50]% Strength <in [Snow] tiles>",
-            "Double movement <in [Tundra] tiles>",
-            "Double movement <in [Snow] tiles>",
+            "[+2] Movement <in [Tundra] tiles>"
+            "[+2] Movement <in [Tundra] tiles>"
             "[1] additional attacks per turn"
         ],
         "unitTypes": ["Scout"]
@@ -134,6 +134,12 @@
             "Unavailable",
             "[-30]% Strength",
             "[-10] Sight"
+        ]
+    },
+    {
+        "name": "Landlocked",
+        "uniques": [
+            "Cannot embark"
         ]
     }
 ]

@@ -22,6 +22,10 @@
             // Begin Escort Boosts
             "Transfer Movement to [Civilian]",
             // End Escort Boosts
+            // Fix Scouts constantly embarking for no reason
+            "[This Unit] gains the [Landlocked] promotion <for [0] movement> <for units without [Landlocked]>",
+            "[This Unit] loses the [Landlocked] promotion <for [0] movement> <for units with [Landlocked]>"
+            // End Scouts Constantly embarking for no reason
         ]
     }
 ]

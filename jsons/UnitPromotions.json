@@ -324,8 +324,8 @@
         "name": "Relentless I",
         "prerequisites": ["Survivalism III"],
         "uniques": [
-            "[This Unit] upgrades for free including special upgrades <upon entering a new era>",
-            "Can move after attacking"
+            "Can move after attacking",
+            "Comment [Auto-upgrades when the corresponding tech is researched.]"
         ],
         "unitTypes": ["Scout"]
     },

@@ -4,10 +4,10 @@ Innate abilities, upgrade path and new promotions paths for Scouts.
 Innate abilities:
 -> Ignore terrain costs.
 -> Transfer movement to civilian units.
--> Gain xp when discovering resources (bonus < luxury < strategic), ancient ruins and natural wonders.
--> Gain xp when ending their turn in hostile territory. 
+-> Gain xp when discovering resources (1), ancient ruins (5) and natural wonders (10).
+-> Gain xp when ending their turn in hostile territory (1). 
 -> Can be Landlocked to avoid automatic embark while exploring (0 movement cost).
--> Gets free promotions based on surrounding terrain around (Riverwarden I if next to River, Groovewarden I if next to Forest/Jungle, etc.). Applies to gifted units. 
+-> Gets free promotions based on surrounding terrain around (Riverwarden I if next to River, Groovewarden I if next to Forest/Jungle, etc.). Applies to gifted units. Try to position the scout in an area where it can get as many free promotions as possible.
 
 Upgrade path:
 -> Javelin (Bronze Working, Ranged Attack) 

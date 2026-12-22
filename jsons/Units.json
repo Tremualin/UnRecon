@@ -9,6 +9,7 @@
         "upgradesTo": "Javelin",
         "uniques": [
             "Never appears as a Barbarian unit",
+            "[This Unit] upgrades for free <upon turn start> <after discovering [Bronze Working]> <for units with [Relentless I]> <hidden from users> ",
         ],
         "promotions": ["Fresh Scout"],
         "attackSound": "nonmetalhit"
@@ -24,6 +25,9 @@
         "requiredTech": "Bronze Working",
         "obsoleteTech": "Machinery",
         "upgradesTo": "Skirmisher",
+        "uniques": [
+            "[This Unit] upgrades for free <upon turn start> <after discovering [Machinery]> <for units with [Relentless I]> <hidden from users> ",
+        ],
         "promotions": ["Fresh Scout"],
         "attackSound": "metalhit"
     },
@@ -38,6 +42,9 @@
         "requiredTech": "Machinery",
         "obsoleteTech": "Rifling",
         "upgradesTo": "Ranger",
+        "uniques": [
+            "[This Unit] upgrades for free <upon turn start> <after discovering [Rifling]> <for units with [Relentless I]> <hidden from users> ",
+        ],
         "promotions": ["Fresh Scout"],
         "attackSound": "metalhit"
     },
@@ -52,6 +59,9 @@
         "requiredTech": "Rifling",
         "obsoleteTech": "Flight",
         "upgradesTo": "Commando",
+        "uniques": [
+            "[This Unit] upgrades for free <upon turn start> <after discovering [Flight]> <for units with [Relentless I]> <hidden from users> ",
+        ],
         "promotions": ["Fresh Scout"],
         "attackSound": "shot"
     },
@@ -66,6 +76,9 @@
         "requiredTech": "Flight",
         "obsoleteTech": "Radar",
         "upgradesTo": "Infiltrator",
+        "uniques": [
+            "[This Unit] upgrades for free <upon turn start> <after discovering [Radar]> <for units with [Relentless I]> <hidden from users> "
+        ],
         "promotions": ["Fresh Scout"],
         "attackSound": "shot"
     },
@@ -81,7 +94,8 @@
         "obsoleteTech": "Nanotechnology",
         "upgradesTo": "Operative",
         "uniques": [
-            "May Paradrop to [Land] tiles up to [9] tiles away <in [{Friendly} {Land}] tiles>"
+            "May Paradrop to [Land] tiles up to [9] tiles away <in [{Friendly} {Land}] tiles>",
+            "[This Unit] upgrades for free <upon turn start> <after discovering [Nanotechnology]> <for units with [Relentless I]> <hidden from users> "
         ],
         "promotions": ["Fresh Scout"],
         "attackSound": "shot"
@@ -114,6 +128,9 @@
         "cost": 25,
         "obsoleteTech": "Machinery",
         "upgradesTo": "Skirmisher",
+        "uniques": [
+            "[This Unit] upgrades for free <upon turn start> <after discovering [Machinery]> <for units with [Relentless I]> <hidden from users> "
+        ],
         "promotions": ["Fresh Scout"],
         "attackSound": "arrow"
     },
@@ -127,6 +144,9 @@
         "cost": 40,
         "obsoleteTech": "Machinery",
         "upgradesTo": "Skirmisher",
+        "uniques": [
+            "[This Unit] upgrades for free <upon turn start> <after discovering [Machinery]> <for units with [Relentless I]> <hidden from users> "
+        ],
         "promotions": ["Fresh Scout"],
         "attackSound": "nonmetalhit"
     },

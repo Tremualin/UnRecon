@@ -1,14 +1,15 @@
 # UnRecon
-Innate abilities, upgrade path and new promotions for Scouts.
+Innate abilities, upgrade path and new promotions paths for Scouts.
 
 Innate abilities:
 -> Ignore terrain costs.
 -> Transfer movement to civilian units.
 -> Gain xp when discovering resources (bonus < luxury < strategic), ancient ruins and natural wonders.
 -> Gain xp when ending their turn in hostile territory. 
--> Can be Landlocked to prevent automatic embark while exploring.
+-> Can be Landlocked to avoid automatic embark while exploring (0 movement cost).
+-> Gets free promotions based on surrounding terrain around (Riverwarden I if next to River, Groovewarden I if next to Forest/Jungle, etc.). Applies to gifted units. 
 
-Upgrades:
+Upgrade path:
 -> Javelin (Bronze Working, Ranged Attack) 
 -> Skirmisher (Machinery, Ranged Attack, +1 Movement) 
 -> Ranger (Rifling, Ranged Attack, +1 Movement) 
@@ -16,24 +17,17 @@ Upgrades:
 -> Infiltrator (Radar, Ranged Attack, +2 Movement, Paradrop) 
 -> Operative (Nanotechnology, Ranged Attack, +2 Movement, Long Range Paradrop) 
 
-Promotions (tiers):
--> Explorer (1-3): 
---> +2 Movement in Grassland/Plains, +25% Strength in Open Terrain 
---> +2 Movement in Rivers, +25 Strength in Rivers, no combat penalty in Rivers
---> +2 Movement in Coastal tiles. +1 Sight in Coastal tiles. No combat penalty when attacking from a Coast.
--> Trailblazer (2-4): 
---> +15% Strenghh in Rough terrain, +2 Movement in Hills, +1 Sight in Hills, 
---> +15% Strenghh in Rough terrain, +2 Movement in Forest, Can move after attacking
---> +15% Strenghh in Rough terrain, +2 Movement in Jungle, No movement cost to pillage, Ignores zone of control
-->Outrider (3-5): 
---> +%50 Strength in Marsh, +2 Movement in Marsh, 50% chance to Bog Down (-15% Strength and -2 Movement) enemy units when attacking. 
---> +50% Strength in Desert, +2 Movement in Desert, 25% chance to Blind (-30% Strength, -10 Sight) enemy units when attacking
---> +50 % Strength in Tundra/Snow, +2 Movement in Tundra/Snow, +1 Attack
--> Spotter (4-5):
---> Can see invisible land units, -15% Strength to adjacent enemy land units
---> -30% Strength to adjacent enemy land units
--> Ghost
---> May enter foreign tiles without open borders, invisible in rough terrain, improvements and pillaged tiles
+Additional promotions paths (besides the base ones):
+->Ashwarden I-III: increases strength in tiles that have been improved or pillaged, allows ignoring zone of control, pillaging with no movement cost, and becoming invisible in tiles that have been improved or pillaged.
+->Frostwarden I-III: increases sight, movement and strength in tundra and snow; becoming invisible to non-adjacent units in snow, and applying a deadly Frostbite de-buff to enemy units when fighting in snow/tundra.
+Grovewarden I-III: increases movement and strength in forest and jungle; additional strength vs ranged attacks in forest and jungle, and becoming invisible in forest or jungle.
+Ridgewarden I-III: increases sight, range, movement and strength in hills.
+Riverwarden I-III: increases movement and strength in river and marsh; becoming invisible to non-adjacent units in river and marsh, and applying a Bogged Down de-buff to enemy units when fighting in river/marsh.
+Sandwarden I-III: increases sight, movement and strength in desert; becoming invisible to non-adjacent units in desert, and applying a deadly Parched de-buff to enemy units when fighting in non-freshwater desert.
+Shorewarden I-III: increases sight, movement and strength in coastal tiles; reduces the cost of embarking/disembarking.
+Spotter I-II: reveals invisible land units (other scouts), and de-buffs all adjacent enemies.
+Relentless I-II:: automatically upgrades upon era change; can move after attacking; additional attacks granted depending for each terrain mastery.
 
 Additional changes:
 Removed crudely drawn maps from ancient ruins, since they spoil the XP gaining ability of Scouts.
+Removed unit upgrades from ancient ruins, since they can quickly make for an overpowered Scout if when combined with Relentless.

@@ -1,100 +1,311 @@
 [
     {
-        "name": "Explorer I",
+        "name": "Frostwarden I",
+        "prerequisites": ["Scouting II", "Survivalism II"],
         "uniques": [
-            "[+2] Movement <in [Grassland] tiles>",
-            "[+2] Movement <in [Plains] tiles>",
-            "[+15]% Strength <when defending> <in [Open terrain] tiles>",
+            "[+1] Sight <in [Tundra] tiles>",
+            "[+1] Sight <in [Snow] tiles>",
+            "[+1] Movement <in [Tundra] tiles>",
+            "[+1] Movement <in [Snow] tiles>",
+            "[+20]% Strength <in [Tundra] tiles>",
+            "[+20]% Strength <in [Snow] tiles>"
         ],
         "unitTypes": ["Scout"]
     },
     {
-        "name": "Explorer II",
-        "prerequisites": ["Explorer I"],
+        "name": "Frostwarden II",
+        "prerequisites": ["Frostwarden I"],
         "uniques": [
-            "[+2] Movement <in [River] tiles>",
-            "[+15]% Strength <when defending> <in [River] tiles>",
+            "[+1] Movement <in [Tundra] tiles>",
+            "[+1] Movement <in [Snow] tiles>",
+            "[+20]% Strength  <in [Tundra] tiles>",
+            "[+20]% Strength <in [Snow] tiles>",
+            "Comment [Tundras are cold, harsh environments, with nowhere to hide]",
+            "Invisible to non-adjacent units <in [Snow] tiles>"
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Frostwarden III",
+        "prerequisites": ["Frostwarden II"],
+        "uniques": [
+            "[+20]% Strength  <in [Tundra] tiles>",
+            "[+20]% Strength <in [Snow] tiles>",
+            "No damage penalty for wounded units",
+            "[Target Unit] gains the [Frostbite I] status for [1] turn(s) <upon damaging a [{Land} {non-[Armored]} {non-[Frostwarden I]}] unit> <in [Tundra] tiles> <with [50]% chance>",
+            "[Target Unit] gains the [Frostbite I] status for [1] turn(s) <upon damaging a [{Land} {non-[Armored]} {non-[Frostwarden I]}] unit> <in [Snow] tiles> <with [80]% chance>",
+            "Comment [[Frostbite I] prevents healing (unless pillaging), reduces movement, and grows stronger while the unit remains wounded in cold weather. Entering an improved tile or city center removes it. Units dies after 3 turns if nothing is done to stop the frostbite.]"
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Frostbite I",
+        "uniques": [
+            "[-15]% Strength",
+            "Can only heal by pillaging",
+            "[This Unit] gains the [Frostbite II] status for [1] turn(s) <upon ending a turn in a [{non-[City center]} {non-[improved]} {Tundra}] tile> <when [Wounded]>",
+            "[This Unit] gains the [Frostbite II] status for [1] turn(s) <upon ending a turn in a [{non-[City center]} {non-[improved]} {Snow}] tile> <when [Wounded]>"
+        ]
+    },
+    {
+        "name": "Frostbite II",
+        "uniques": [
+            "[-1] Movement <for [non-[Mounted]] units>",
+            "[-2] Movement <for [Mounted] units>",
+            "[-30]% Strength",
+            "Can only heal by pillaging",
+            "[This Unit] gains the [Frostbite III] status for [1] turn(s) <upon ending a turn in a [{non-[City center]} {non-[improved]} {Tundra}] tile> <when [Wounded]>",
+            "[This Unit] gains the [Frostbite III] status for [1] turn(s) <upon ending a turn in a [{non-[City center]} {non-[improved]} {Snow}] tile> <when [Wounded]>"
+        ]
+    },
+    {
+        "name": "Frostbite III",
+        "uniques": [
+            "[-2] Movement <for [non-[Mounted]] units>",
+            "[-3] Movement <for [Mounted] units>",
+            "[-45]% Strength",
+            "Can only heal by pillaging",
+            "[This Unit] is destroyed <upon ending a turn in a [{non-[City center]} {non-[improved]} {Tundra}] tile> <when [Wounded]>",
+            "[This Unit] is destroyed <upon ending a turn in a [{non-[City center]} {non-[improved]} {Snow}] tile> <when [Wounded]>"
+        ]
+    },
+    {
+        "name": "Ridgewarden I",
+        "prerequisites": ["Scouting II", "Survivalism II"],
+        "uniques": [
+            "[+1] Sight <in [Hill] tiles>",
+            "[+1] Movement <in [Hill] tiles>",
+            "[+20]% Strength <in [Hill] tiles>"
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Ridgewarden II",
+        "prerequisites": ["Ridgewarden I"],
+        "uniques": [
+            "Can see over obstacles <in [Hill] tiles>",
+            "[+1] Movement <in [Hill] tiles>",
+            "[+20]% Strength <in [Hill] tiles>"
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Ridgewarden III",
+        "prerequisites": ["Ridgewarden II"],
+        "uniques": [
+            "[+1] Range <in [Hill] tiles>",
+            "[+20]% Strength  <in [Hill] tiles>",
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Riverwarden I",
+        "prerequisites": ["Scouting II", "Survivalism II"],
+        "uniques": [
+            "[+1] Movement <in [River] tiles>",
+            "[+1] Movement <in [Marsh] tiles>",
+            "[+20]% Strength  <in [River] tiles>",
+            "[+20]% Strength <in [Marsh] tiles>",
             "Eliminates combat penalty for attacking over a river"
         ],
         "unitTypes": ["Scout"]
     },
     {
-        "name": "Explorer III",
-        "prerequisites": ["Explorer II"],
+        "name": "Riverwarden II",
+        "prerequisites": ["Riverwarden I"],
         "uniques": [
-            "[+1] Sight <in [Coastal] tiles>",
-            "[+2] Movement <in [Coastal] tiles>",
-            "[+15]% Strength <when defending> <in [Coastal] tiles>",
-            "Eliminates combat penalty for attacking across a coast"
+            "[+1] Movement <in [River] tiles>",
+            "[+1] Movement <in [Marsh] tiles>",
+            "[+20]% Strength  <in [River] tiles>",
+            "[+20]% Strength <in [Marsh] tiles>",
+            "Invisible to non-adjacent units <in [River] tiles>",
+            "Invisible to non-adjacent units <in [Marsh] tiles>"
         ],
         "unitTypes": ["Scout"]
     },
     {
-        "name": "Trailblazer I",
-        "prerequisites": ["Survivalism I", "Scouting I", "Explorer I"],
+        "name": "Riverwarden III",
+        "prerequisites": ["Riverwarden II"],
         "uniques": [
-            "[+15]% Strength <in [Rough terrain] tiles>",
-            "[+2] Movement <in [Hill] tiles>",
-            "[+1] Sight <in [Hill] tiles>"
+            "[+20]% Strength  <in [River] tiles>",
+            "[+20]% Strength <in [Marsh] tiles>",
+            "[Target Unit] gains the [Bogged Down] status for [1] turn(s) <upon damaging a [{Land} {non-[Amphibious]} {non-[Riverwarden I]}] unit> <in [River] tiles> <with [50]% chance>",
+            "[Target Unit] gains the [Bogged Down] status for [2] turn(s) <upon damaging a [{Land} {non-[Amphibious]} {non-[Riverwarden I]}] unit> <in [Marsh] tiles> <with [80]% chance>",
+            "Comment [[Bogged Down] applies -2 movement, -20% strength and nullifies defensive terrain bonuses]"
         ],
         "unitTypes": ["Scout"]
     },
     {
-        "name": "Trailblazer II",
-        "prerequisites": ["Trailblazer I"],
+        "name": "Bogged Down",
         "uniques": [
-            "[+15]% Strength <in [Rough terrain] tiles>",
-            "[+2] Movement <in [Forest] tiles>",
-            "Can move after attacking"
+            "[-2] Movement",
+            "[-15]% Strength",
+            "No defensive terrain bonus"
+        ]
+    },
+    {
+        "name": "Sandwarden I",
+        "prerequisites": ["Scouting II", "Survivalism II"],
+        "uniques": [
+            "[+1] Sight <in [Desert] tiles>",
+            "[+1] Movement <in [Desert] tiles>",
+            "[+20]% Strength  <in [Desert] tiles>"
         ],
         "unitTypes": ["Scout"]
     },
     {
-        "name": "Trailblazer III",
-        "prerequisites": ["Trailblazer II"],
+        "name": "Sandwarden II",
+        "prerequisites": ["Sandwarden I"],
         "uniques": [
-            "[+15]% Strength <in [Rough terrain] tiles>",
-            "[+2] Movement <in [Jungle] tiles>",
-            "No movement cost to pillage",
+            "[+1] Movement <in [Desert] tiles>",
+            "[+20]% Strength <in [Desert] tiles>",
+            "Invisible to non-adjacent units <in [Desert] tiles>"
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Sandwarden III",
+        "prerequisites": ["Sandwarden II"],
+        "uniques": [
+            "[+20]% Strength <in [Desert] tiles>",
+            "[Target Unit] gains the [Parched I] status for [1] turn(s) <upon damaging a [{Land} {non-[Sandwarden I]} {non-[Giant Death Robot]}] unit> <in [{non-[Fresh Water]} {Desert}] tiles> <with [80]% chance>",
+            "Comment [[Parched I] applies a movement and strength penalty and grows stronger unless the unit finds a source of [Fresh Water] or some other way to cool down. If left unattended, the unit will die of thirst after 3 turns.]"
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Parched I",
+        "uniques": [
+            "[-1] Movement",
+            "[-15]% Strength",
+            "[This Unit] gains the [Parched II] status for [1] turn(s) <upon ending a turn in a [{non-[Fresh Water]} {non-[City center]} {non-[improved]} {Desert}] tile>"
+        ]
+    },
+    {
+        "name": "Parched II",
+        "uniques": [
+            "[-2] Movement",
+            "[-1] Sight",
+            "[-30]% Strength",
+            "[This Unit] gains the [Parched III] status for [1] turn(s) <upon ending a turn in a [{non-[Fresh Water]} {non-[City center]} {non-[improved]} {Desert}] tile>",
+        ]
+    },
+    {
+        "name": "Parched III",
+        "uniques": [
+            "[-3] Movement",
+            "[-2] Sight",
+            "[-45]% Strength",
+            "[This Unit] is destroyed <upon ending a turn in a [{non-[Fresh Water]} {non-[City center]} {non-[improved]} {Desert}] tile>"
+        ]
+    },
+    {
+        "name": "Grovewarden I",
+        "prerequisites": ["Scouting II", "Survivalism II"],
+        "uniques": [
+            "[+1] Movement <in [Forest] tiles>",
+            "[+1] Movement <in [Jungle] tiles>",
+            "[+20]% Strength  <in [Forest] tiles>",
+            "[+20]% Strength  <in [Jungle] tiles>",
+            "[+15]% Strength <vs [Ranged] units> <when defending> <in [Forest] tiles>",
+            "[+15]% Strength <vs [Ranged] units> <when defending> <in [Jungle] tiles>"
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Grovewarden II",
+        "prerequisites": ["Grovewarden I"],
+        "uniques": [
+            "[+1] Movement <in [Forest] tiles>",
+            "[+1] Movement <in [Jungle] tiles>",
+            "[+20]% Strength  <in [Forest] tiles>",
+            "[+20]% Strength  <in [Jungle] tiles>",
+            "[+15]% Strength <vs [Ranged] units> <when defending> <in [Forest] tiles>",
+            "[+15]% Strength <vs [Ranged] units> <when defending> <in [Jungle] tiles>"
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Grovewarden III",
+        "prerequisites": ["Grovewarden II"],
+        "uniques": [
+            "[+20]% Strength <in [Forest] tiles>",
+            "[+20]% Strength <in [Jungle] tiles>",
+            "[+15]% Strength <vs [Ranged] units> <when defending> <in [Forest] tiles>",
+            "[+15]% Strength <vs [Ranged] units> <when defending> <in [Jungle] tiles>",
+            "Invisible to others <in [Forest] tiles>",
+            "Invisible to others <in [Jungle] tiles>"
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Ashwarden I",
+        "prerequisites": ["Scouting II", "Survivalism II"],
+        "uniques": [
+            "[+20]% Strength <in [improved] tiles>",
+            "[+25]% Strength <in [pillaged] tiles>",
             "Ignores Zone of Control"
         ],
         "unitTypes": ["Scout"]
     },
     {
-        "name": "Outrider I",
-        "prerequisites": ["Survivalism II", "Trailblazer I", "Explorer II", "Scouting II"],
+        "name": "Ashwarden II",
+        "prerequisites": ["Ashwarden I"],
         "uniques": [
-            "[+50]% Strength <in [Marsh] tiles>",
-            "[+2] Movement <in [Marsh] tiles>"
-             "[Target Unit] gains the [Bogged Down] status for [1] turn(s) <upon damaging a [Military] unit> <with [50]% chance>"
+            "[+20]% Strength <in [improved] tiles>",
+            "[+25]% Strength <in [pillaged] tiles>",
+            "No movement cost to pillage"
         ],
         "unitTypes": ["Scout"]
     },
     {
-        "name": "Outrider II",
-        "prerequisites": ["Outrider I"],
+        "name": "Ashwarden III",
+        "prerequisites": ["Ashwarden II"],
         "uniques": [
-            "[+50]% Strength <in [Desert] tiles>",
-            "[+2] Movement <in [Desert] tiles>"
-             "[Target Unit] gains the [Blinded] status for [1] turn(s) <upon damaging a [Military] unit> <with [25]% chance>"
+            "[+20]% Strength <in [improved] tiles>",
+            "[+25]% Strength <in [pillaged] tiles>",
+            "Invisible to others <in [improved] tiles>",
+            "Invisible to others <in [pillaged] tiles>"
         ],
         "unitTypes": ["Scout"]
     },
     {
-        "name": "Outrider III",
-        "prerequisites": ["Outrider II"],
+        "name": "Shorewarden I",
+        "prerequisites": ["Scouting II", "Survivalism II"],
         "uniques": [
-            "[+50]% Strength <in [Tundra] tiles>",
-            "[+50]% Strength <in [Snow] tiles>",
-            "[+2] Movement <in [Tundra] tiles>"
-            "[+2] Movement <in [Tundra] tiles>"
-            "[1] additional attacks per turn"
+            "[+1] Sight <in [Coastal] tiles>",
+            "[+1] Movement <in [Coastal] tiles>",
+            "[+20]% Strength <in [Coastal] tiles>",
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Shorewarden II",
+        "prerequisites": ["Shorewarden I"],
+        "uniques": [
+            "[+1] Sight <in [Coastal] tiles>",
+            "[+1] Movement <in [Coastal] tiles>",
+            "[+20]% Strength <in [Coastal] tiles>",
+            "Eliminates combat penalty for attacking across a coast"
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Shorewarden III",
+        "prerequisites": ["Shorewarden II"],
+        "uniques": [
+            "[+1] Sight <in [Coastal] tiles>",
+            "[+1] Movement <in [Coastal] tiles>",
+            "[+20]% Strength <in [Coastal] tiles>",
+            "[1] Movement point cost to embark",
+            "[1] Movement point cost to disembark"
+
         ],
         "unitTypes": ["Scout"]
     },
     {
         "name": "Spotter I",
-        "prerequisites": ["Outrider I", "Survivalism III", "Scouting III", "Trailblazer II", "Explorer III"],
+        "prerequisites": ["Scouting III"],
         "uniques": [
             "Can see invisible [Land] units",
             "[-15]% Strength for enemy [{Land} {Military}] units in adjacent [All] tiles"
@@ -110,36 +321,62 @@
         "unitTypes": ["Scout"]
     },
     {
-        "name": "Ghost",
-        "prerequisites": ["Outrider II", "Trailblazer III"],
+        "name": "Relentless I",
+        "prerequisites": ["Survivalism III"],
         "uniques": [
-            "May enter foreign tiles without open borders",
-            "Invisible to others <in [Rough terrain] tiles>",
-            "Invisible to others <in [improved] tiles>",
-            "Invisible to others <in [pillaged] tiles>"
+            "[This Unit] upgrades for free including special upgrades <upon entering a new era>",
+            "Can move after attacking"
         ],
         "unitTypes": ["Scout"]
     },
     {
-        "name": "Bogged Down",
+        "name": "Relentless II",
+        "prerequisites": ["Relentless I"],
         "uniques": [
-            "Unavailable",
-            "[-15]% Strength",
-            "[-2] Movement"
-        ]
-    },
-    {
-        "name": "Blinded",
-        "uniques": [
-            "Unavailable",
-            "[-30]% Strength",
-            "[-10] Sight"
-        ]
+            "[+1] additional attacks per turn <in [improved] tiles> <for units with [Ashwarden III]>",
+            "[+1] additional attacks per turn <in [pillaged] tiles> <for units with [Ashwarden III]>",
+            "[+1] additional attacks per turn <in [Tundra] tiles> <for units with [Frostwarden III]>",
+            "[+1] additional attacks per turn <in [Snow] tiles> <for units with [Frostwarden III]>",
+            "[+1] additional attacks per turn <in [Forest] tiles> <for units with [Grovewarden III]>",
+            "[+1] additional attacks per turn <in [Jungle] tiles> <for units with [Grovewarden III]>",
+            "[+1] additional attacks per turn <in [Hill] tiles> <for units with [Ridgewarden III]>",
+            "[+1] additional attacks per turn <in [River] tiles> <for units with [Riverwarden III]>",
+            "[+1] additional attacks per turn <in [Marsh] tiles> <for units with [Riverwarden III]>",
+            "[+1] additional attacks per turn <in [Desert] tiles> <for units with [Sandwarden III]>"
+        ],
+        "unitTypes": ["Scout"]
     },
     {
         "name": "Landlocked",
         "uniques": [
             "Cannot embark"
+        ]
+    },
+    {
+        "name": "Fresh Scout",
+        "uniques": [
+            "Not shown on world screen",
+            "Comment [A [Fresh Scout] will learn warden promotions of level 1 from all of the adjacent tiles at the end of their turn]"
+            "[This Unit] gains the [Frostwarden I] promotion <upon gaining the [Seasoned Scout] promotion> <within [1] tiles of a [Tundra]> <for units without [Seasoned Scout]> <hidden from users>",
+            "[This Unit] gains the [Frostwarden I] promotion <upon gaining the [Seasoned Scout] promotion> <within [1] tiles of a [Snow]> <for units without [Seasoned Scout]> <hidden from users>",
+            "[This Unit] gains the [Ridgewarden I] promotion <upon gaining the [Seasoned Scout] promotion> <within [1] tiles of a [Hill]> <for units without [Seasoned Scout]> <hidden from users>",
+            "[This Unit] gains the [Ridgewarden I] promotion <upon gaining the [Seasoned Scout] promotion> <within [1] tiles of a [Mountain]> <for units without [Seasoned Scout]> <hidden from users>",
+            "[This Unit] gains the [Riverwarden I] promotion <upon gaining the [Seasoned Scout] promotion> <within [1] tiles of a [River]> <for units without [Seasoned Scout]> <hidden from users>",
+            "[This Unit] gains the [Riverwarden I] promotion <upon gaining the [Seasoned Scout] promotion> <within [1] tiles of a [Marsh]> <for units without [Seasoned Scout]> <hidden from users>",
+            "[This Unit] gains the [Shorewarden I] promotion <upon gaining the [Seasoned Scout] promotion> <within [1] tiles of a [Coastal]> <for units without [Seasoned Scout]> <hidden from users>",
+            "[This Unit] gains the [Grovewarden I] promotion <upon gaining the [Seasoned Scout] promotion> <within [1] tiles of a [Forest]> <for units without [Seasoned Scout]> <hidden from users>",
+            "[This Unit] gains the [Grovewarden I] promotion <upon gaining the [Seasoned Scout] promotion> <within [1] tiles of a [Jungle]> <for units without [Seasoned Scout]> <hidden from users>",
+            "[This Unit] gains the [Sandwarden I] promotion <upon gaining the [Seasoned Scout] promotion> <within [1] tiles of a [Desert]> <for units without [Seasoned Scout]> <hidden from users>",
+            "[This Unit] loses the [Fresh Scout] promotion <upon gaining the [Seasoned Scout] promotion> <hidden from users>",
+            "[This Unit] gains the [Seasoned Scout] promotion <upon turn end>",
+        ]
+    },
+    {
+        "name": "Seasoned Scout",
+        "uniques": [
+            "Not shown on world screen",
+            "Comment [A [Seasoned Scout] has already learnt what they could from their starting environment and will not do so again, unlike a [Fresh Scout]]"
+            "[This Unit] loses the [Fresh Scout] promotion <upon turn end> <hidden from users>",
         ]
     }
 ]

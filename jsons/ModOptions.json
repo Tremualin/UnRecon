@@ -1,4 +1,4 @@
 {
     "author": "Tremualin",
-  	"ruinRewardsToRemove": ["crudelyDrawnMap"]
+  	"ruinRewardsToRemove": ["crudelyDrawnMap", "unitUpgrade"]
 }

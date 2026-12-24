@@ -283,7 +283,7 @@
             "[+1] additional attacks per turn <in [River] tiles> <for units with [Riverwarden III]>",
             "[+1] additional attacks per turn <in [Marsh] tiles> <for units with [Riverwarden III]>",
             "[+1] additional attacks per turn <in [Desert] tiles> <for units with [Sandwarden III]>",
-            "[+1] additional attacks per turn <in [Desert] tiles> <for units with [Shorewarden III]>"
+            "[+1] additional attacks per turn <in [Coastal] tiles> <for units with [Shorewarden III]>"
         ],
         "unitTypes": ["Scout"]
     },

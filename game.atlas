@@ -11,56 +11,56 @@ UnitPromotionIcons/Ashwarden
   orig: 512, 512
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Bogged Down
+UnitPromotionIcons/Fresh Scout
   rotate: false
   xy: 4, 524
   size: 512, 512
   orig: 512, 512
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Combat Medic
+UnitPromotionIcons/Frostwarden
   rotate: false
   xy: 524, 1044
   size: 512, 512
   orig: 512, 512
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Fresh Scout
+UnitPromotionIcons/Grovewarden
   rotate: false
   xy: 4, 4
   size: 512, 512
   orig: 512, 512
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Frostbite
+UnitPromotionIcons/Landlocked
   rotate: false
   xy: 524, 524
   size: 512, 512
   orig: 512, 512
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Frostwarden
+UnitPromotionIcons/Relentless
   rotate: false
   xy: 1044, 1044
   size: 512, 512
   orig: 512, 512
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Grovewarden
+UnitPromotionIcons/Ridgewarden
   rotate: false
   xy: 524, 4
   size: 512, 512
   orig: 512, 512
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Landlocked
+UnitPromotionIcons/Riverwarden
   rotate: false
   xy: 1044, 524
   size: 512, 512
   orig: 512, 512
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Parched
+UnitPromotionIcons/Sandwarden
   rotate: false
   xy: 1044, 4
   size: 512, 512
@@ -69,209 +69,195 @@ UnitPromotionIcons/Parched
   index: -1
 
 game2.png
-size: 2048, 2048
+size: 2048, 1024
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
 TileSets/AbsoluteUnits/Units/Commando
   rotate: false
-  xy: 1672, 1869
+  xy: 1672, 829
   size: 95, 81
   orig: 95, 81
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Commando-1
   rotate: false
-  xy: 4, 93
+  xy: 1780, 937
   size: 95, 81
   orig: 95, 81
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Commando-2
   rotate: false
-  xy: 112, 201
+  xy: 4, 93
   size: 95, 81
   orig: 95, 81
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Infiltrator
   rotate: false
-  xy: 220, 309
+  xy: 112, 205
   size: 95, 81
   orig: 95, 81
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Infiltrator-1
   rotate: false
-  xy: 1044, 1137
+  xy: 324, 417
   size: 95, 81
   orig: 95, 81
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Infiltrator-2
   rotate: false
-  xy: 1256, 1349
+  xy: 1564, 617
   size: 95, 81
   orig: 95, 81
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Javelin
   rotate: false
-  xy: 1564, 1657
+  xy: 1883, 937
   size: 95, 81
   orig: 95, 81
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Javelin-1
   rotate: false
-  xy: 1775, 1869
+  xy: 4, 4
   size: 95, 81
   orig: 95, 81
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Javelin-2
   rotate: false
-  xy: 4, 4
+  xy: 427, 417
   size: 95, 81
   orig: 95, 81
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Operative
   rotate: false
-  xy: 1044, 1226
+  xy: 112, 294
   size: 96, 96
   orig: 96, 96
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Operative-1
   rotate: false
-  xy: 1152, 1334
+  xy: 220, 402
   size: 96, 96
   orig: 96, 96
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Operative-2
   rotate: false
-  xy: 1564, 1746
+  xy: 1564, 706
   size: 96, 96
   orig: 96, 96
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Ranger
   rotate: false
-  xy: 323, 309
+  xy: 1564, 528
   size: 95, 81
   orig: 95, 81
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Ranger-1
   rotate: false
-  xy: 1044, 1048
+  xy: 530, 417
   size: 95, 81
   orig: 95, 81
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Ranger-2
   rotate: false
-  xy: 1359, 1349
+  xy: 633, 417
   size: 95, 81
   orig: 95, 81
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skirmisher
   rotate: false
-  xy: 1564, 1568
+  xy: 736, 417
   size: 95, 81
   orig: 95, 81
   offset: 0, 0
   index: -1
+UnitIcons/Apedemaks Bow
+  rotate: false
+  xy: 4, 398
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 UnitIcons/Commando
   rotate: false
-  xy: 4, 290
+  xy: 1564, 918
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Infiltrator
   rotate: false
-  xy: 1044, 1330
+  xy: 4, 290
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Javelin
   rotate: false
-  xy: 1878, 1900
+  xy: 1986, 968
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitIcons/Operative
   rotate: false
-  xy: 1564, 1850
+  xy: 112, 398
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Pathfinder
+  rotate: false
+  xy: 1564, 810
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Ranger
   rotate: false
-  xy: 4, 182
+  xy: 1672, 918
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Skirmisher
   rotate: false
-  xy: 112, 290
+  xy: 4, 182
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Relentless
-  rotate: false
-  xy: 4, 1438
-  size: 512, 512
-  orig: 512, 512
-  offset: 0, 0
-  index: -1
-UnitPromotionIcons/Ridgewarden
-  rotate: false
-  xy: 4, 918
-  size: 512, 512
-  orig: 512, 512
-  offset: 0, 0
-  index: -1
-UnitPromotionIcons/Riverwarden
-  rotate: false
-  xy: 524, 1438
-  size: 512, 512
-  orig: 512, 512
-  offset: 0, 0
-  index: -1
-UnitPromotionIcons/Sandwarden
-  rotate: false
-  xy: 4, 398
-  size: 512, 512
-  orig: 512, 512
-  offset: 0, 0
-  index: -1
 UnitPromotionIcons/Seasoned Scout
   rotate: false
-  xy: 524, 918
+  xy: 4, 506
   size: 512, 512
   orig: 512, 512
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Shorewarden
   rotate: false
-  xy: 1044, 1438
+  xy: 524, 506
   size: 512, 512
   orig: 512, 512
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Spotter
   rotate: false
-  xy: 524, 398
+  xy: 1044, 506
   size: 512, 512
   orig: 512, 512
   offset: 0, 0

@@ -16,6 +16,19 @@
         "name": "Frostwarden II",
         "prerequisites": ["Frostwarden I"],
         "uniques": [
+            "[+1] Sight <in [Tundra] tiles>",
+            "[+1] Sight <in [Snow] tiles>",
+            "[+1] Movement <in [Tundra] tiles>",
+            "[+1] Movement <in [Snow] tiles>",
+            "[+20]% Strength  <in [Tundra] tiles>",
+            "[+20]% Strength <in [Snow] tiles>"
+        ],
+        "unitTypes": ["Scout"]
+    },
+    {
+        "name": "Frostwarden III",
+        "prerequisites": ["Frostwarden II"],
+        "uniques": [
             "[+1] Movement <in [Tundra] tiles>",
             "[+1] Movement <in [Snow] tiles>",
             "[+20]% Strength  <in [Tundra] tiles>",
@@ -24,50 +37,6 @@
             "Invisible to non-adjacent units <in [Snow] tiles>"
         ],
         "unitTypes": ["Scout"]
-    },
-    {
-        "name": "Frostwarden III",
-        "prerequisites": ["Frostwarden II"],
-        "uniques": [
-            "[+20]% Strength  <in [Tundra] tiles>",
-            "[+20]% Strength <in [Snow] tiles>",
-            "No damage penalty for wounded units",
-            "[Target Unit] gains the [Frostbite I] status for [1] turn(s) <upon damaging a [{Land} {non-[Armored]} {non-[Frostwarden I]}] unit> <in [Tundra] tiles> <with [50]% chance>",
-            "[Target Unit] gains the [Frostbite I] status for [1] turn(s) <upon damaging a [{Land} {non-[Armored]} {non-[Frostwarden I]}] unit> <in [Snow] tiles> <with [80]% chance>",
-            "Comment [[Frostbite I] prevents healing (unless pillaging), reduces movement, and grows stronger while the unit remains wounded in cold weather. Entering an improved tile or city center removes it. Units dies after 3 turns if nothing is done to stop the frostbite.]"
-        ],
-        "unitTypes": ["Scout"]
-    },
-    {
-        "name": "Frostbite I",
-        "uniques": [
-            "[-15]% Strength",
-            "Can only heal by pillaging",
-            "[This Unit] gains the [Frostbite II] status for [1] turn(s) <upon ending a turn in a [{non-[City center]} {non-[improved]} {Tundra}] tile> <when [Wounded]>",
-            "[This Unit] gains the [Frostbite II] status for [1] turn(s) <upon ending a turn in a [{non-[City center]} {non-[improved]} {Snow}] tile> <when [Wounded]>"
-        ]
-    },
-    {
-        "name": "Frostbite II",
-        "uniques": [
-            "[-1] Movement <for [non-[Mounted]] units>",
-            "[-2] Movement <for [Mounted] units>",
-            "[-30]% Strength",
-            "Can only heal by pillaging",
-            "[This Unit] gains the [Frostbite III] status for [1] turn(s) <upon ending a turn in a [{non-[City center]} {non-[improved]} {Tundra}] tile> <when [Wounded]>",
-            "[This Unit] gains the [Frostbite III] status for [1] turn(s) <upon ending a turn in a [{non-[City center]} {non-[improved]} {Snow}] tile> <when [Wounded]>"
-        ]
-    },
-    {
-        "name": "Frostbite III",
-        "uniques": [
-            "[-2] Movement <for [non-[Mounted]] units>",
-            "[-3] Movement <for [Mounted] units>",
-            "[-45]% Strength",
-            "Can only heal by pillaging",
-            "[This Unit] is destroyed <upon ending a turn in a [{non-[City center]} {non-[improved]} {Tundra}] tile> <when [Wounded]>",
-            "[This Unit] is destroyed <upon ending a turn in a [{non-[City center]} {non-[improved]} {Snow}] tile> <when [Wounded]>"
-        ]
     },
     {
         "name": "Ridgewarden I",
@@ -94,6 +63,7 @@
         "prerequisites": ["Ridgewarden II"],
         "uniques": [
             "[+1] Range <in [Hill] tiles>",
+            "[+1] Movement <in [Hill] tiles>",
             "[+20]% Strength  <in [Hill] tiles>",
         ],
         "unitTypes": ["Scout"]
@@ -102,11 +72,12 @@
         "name": "Riverwarden I",
         "prerequisites": ["Scouting II", "Survivalism II"],
         "uniques": [
+            "[+1] Sight <in [River] tiles>",
+            "[+1] Sight <in [Marsh] tiles>",
             "[+1] Movement <in [River] tiles>",
             "[+1] Movement <in [Marsh] tiles>",
             "[+20]% Strength  <in [River] tiles>",
             "[+20]% Strength <in [Marsh] tiles>",
-            "Eliminates combat penalty for attacking over a river"
         ],
         "unitTypes": ["Scout"]
     },
@@ -118,8 +89,7 @@
             "[+1] Movement <in [Marsh] tiles>",
             "[+20]% Strength  <in [River] tiles>",
             "[+20]% Strength <in [Marsh] tiles>",
-            "Invisible to non-adjacent units <in [River] tiles>",
-            "Invisible to non-adjacent units <in [Marsh] tiles>"
+            "Eliminates combat penalty for attacking over a river"
         ],
         "unitTypes": ["Scout"]
     },
@@ -127,21 +97,14 @@
         "name": "Riverwarden III",
         "prerequisites": ["Riverwarden II"],
         "uniques": [
+            "[+1] Movement <in [River] tiles>",
+            "[+1] Movement <in [Marsh] tiles>",
             "[+20]% Strength  <in [River] tiles>",
             "[+20]% Strength <in [Marsh] tiles>",
-            "[Target Unit] gains the [Bogged Down] status for [1] turn(s) <upon damaging a [{Land} {non-[Amphibious]} {non-[Riverwarden I]}] unit> <in [River] tiles> <with [50]% chance>",
-            "[Target Unit] gains the [Bogged Down] status for [2] turn(s) <upon damaging a [{Land} {non-[Amphibious]} {non-[Riverwarden I]}] unit> <in [Marsh] tiles> <with [80]% chance>",
-            "Comment [[Bogged Down] applies -2 movement, -20% strength and nullifies defensive terrain bonuses]"
+            "Invisible to non-adjacent units <in [River] tiles>",
+            "Invisible to non-adjacent units <in [Marsh] tiles>"
         ],
         "unitTypes": ["Scout"]
-    },
-    {
-        "name": "Bogged Down",
-        "uniques": [
-            "[-2] Movement",
-            "[-15]% Strength",
-            "No defensive terrain bonus"
-        ]
     },
     {
         "name": "Sandwarden I",
@@ -157,9 +120,9 @@
         "name": "Sandwarden II",
         "prerequisites": ["Sandwarden I"],
         "uniques": [
+            "[+1] Sight <in [Desert] tiles>",
             "[+1] Movement <in [Desert] tiles>",
-            "[+20]% Strength <in [Desert] tiles>",
-            "Invisible to non-adjacent units <in [Desert] tiles>"
+            "[+20]% Strength <in [Desert] tiles>"
         ],
         "unitTypes": ["Scout"]
     },
@@ -167,37 +130,11 @@
         "name": "Sandwarden III",
         "prerequisites": ["Sandwarden II"],
         "uniques": [
+            "[+1] Movement <in [Desert] tiles>",
             "[+20]% Strength <in [Desert] tiles>",
-            "[Target Unit] gains the [Parched I] status for [1] turn(s) <upon damaging a [{Land} {non-[Sandwarden I]} {non-[Giant Death Robot]}] unit> <in [{non-[Fresh Water]} {Desert}] tiles> <with [80]% chance>",
-            "Comment [[Parched I] applies a movement and strength penalty and grows stronger unless the unit finds a source of [Fresh Water] or some other way to cool down. If left unattended, the unit will die of thirst after 3 turns.]"
+            "Invisible to non-adjacent units <in [Desert] tiles>"
         ],
         "unitTypes": ["Scout"]
-    },
-    {
-        "name": "Parched I",
-        "uniques": [
-            "[-1] Movement",
-            "[-15]% Strength",
-            "[This Unit] gains the [Parched II] status for [1] turn(s) <upon ending a turn in a [{non-[Fresh Water]} {non-[City center]} {non-[improved]} {Desert}] tile>"
-        ]
-    },
-    {
-        "name": "Parched II",
-        "uniques": [
-            "[-2] Movement",
-            "[-1] Sight",
-            "[-30]% Strength",
-            "[This Unit] gains the [Parched III] status for [1] turn(s) <upon ending a turn in a [{non-[Fresh Water]} {non-[City center]} {non-[improved]} {Desert}] tile>",
-        ]
-    },
-    {
-        "name": "Parched III",
-        "uniques": [
-            "[-3] Movement",
-            "[-2] Sight",
-            "[-45]% Strength",
-            "[This Unit] is destroyed <upon ending a turn in a [{non-[Fresh Water]} {non-[City center]} {non-[improved]} {Desert}] tile>"
-        ]
     },
     {
         "name": "Grovewarden I",
@@ -229,6 +166,8 @@
         "name": "Grovewarden III",
         "prerequisites": ["Grovewarden II"],
         "uniques": [
+            "[+1] Movement <in [Forest] tiles>",
+            "[+1] Movement <in [Jungle] tiles>",
             "[+20]% Strength <in [Forest] tiles>",
             "[+20]% Strength <in [Jungle] tiles>",
             "[+15]% Strength <vs [Ranged] units> <when defending> <in [Forest] tiles>",
@@ -325,7 +264,8 @@
         "prerequisites": ["Survivalism III"],
         "uniques": [
             "Can move after attacking",
-            "Comment [Auto-upgrades when the corresponding tech is researched.]"
+            "No damage penalty for wounded units"
+            "Comment [Auto-upgrades when the corresponding tech is researched, even in foreign lands.]"
         ],
         "unitTypes": ["Scout"]
     },
@@ -342,7 +282,8 @@
             "[+1] additional attacks per turn <in [Hill] tiles> <for units with [Ridgewarden III]>",
             "[+1] additional attacks per turn <in [River] tiles> <for units with [Riverwarden III]>",
             "[+1] additional attacks per turn <in [Marsh] tiles> <for units with [Riverwarden III]>",
-            "[+1] additional attacks per turn <in [Desert] tiles> <for units with [Sandwarden III]>"
+            "[+1] additional attacks per turn <in [Desert] tiles> <for units with [Sandwarden III]>",
+            "[+1] additional attacks per turn <in [Desert] tiles> <for units with [Shorewarden III]>"
         ],
         "unitTypes": ["Scout"]
     },

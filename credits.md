@@ -18,13 +18,8 @@ by Lorc under CC BY 3.0
 Ram icon
 by DarkZaitzev under CC BY 3.0
 
-Cold heart icon
-Heart burn icon
 Butterfly icon
 by Lorc under CC BY 3.0
-
-Box trap icon
-by Skoll under CC BY 3.0
 
 Badger icon
 by Caro Asercion under CC BY 3.0

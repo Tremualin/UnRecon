@@ -3,29 +3,19 @@
         "name": "Scout",
         "movementType": "Land",
         "uniques":[
-            // Begin Early Game Boosts
             "Ignores terrain cost",
+            "Transfer Movement to [Civilian]",
             "Can move immediately once bought",
-            // End Early Game Survival Boost
-            // No barbarian Scouts
             "Never appears as a Barbarian unit",
-            // Begin XP Boost when exploring
             "[This Unit] gains [10] XP <upon discovering a Natural Wonder>",
             "[This Unit] gains [5] XP <upon discovering a [Ancient ruins] tile>",
             "[This Unit] gains [1] XP <upon discovering a [Strategic resource] tile>",
             "[This Unit] gains [1] XP <upon discovering a [Luxury resource] tile>",
             "[This Unit] gains [1] XP <upon discovering a [Bonus resource] tile>",
-            // End XP Boost when exploring
-            // Begin XP Boost while doing Recon
+            "[This Unit] gains [1] XP <upon discovering a [all] tile> <with [20]% chance>",
             "[This Unit] gains [1] XP <upon ending a turn in a [Hostile] tile>",
-            // End XP Boost while doing Recon
-            // Begin Escort Boosts
-            "Transfer Movement to [Civilian]",
-            // End Escort Boosts
-            // Fix Scouts constantly embarking for no reason
             "[This Unit] gains the [Landlocked] promotion <for [0] movement> <for units without [Landlocked]>",
             "[This Unit] loses the [Landlocked] promotion <for [0] movement> <for units with [Landlocked]>"
-            // End Scouts Constantly embarking for no reason
         ]
     }
 ]

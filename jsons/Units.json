@@ -147,7 +147,7 @@
         "uniques": [
             "[This Unit] upgrades for free <upon turn start> <after discovering [Machinery]> <for units with [Relentless I]> <hidden from users> "
         ],
-        "promotions": ["Fresh Scout"],
+        "promotions": ["Fresh Scout", "Native Tongue"],
         "attackSound": "nonmetalhit"
     },
 ]

@@ -319,5 +319,13 @@
             "Comment [A [Seasoned Scout] has already learnt what they could from their starting environment and will not do so again, unlike a [Fresh Scout]]"
             "[This Unit] loses the [Fresh Scout] promotion <upon turn end> <hidden from users>",
         ]
-    }
+    },
+    { // Rekmod compatibility
+        "name": "Native Tongue", 
+        "uniques": [
+            "Ignores ruins <hidden from users>",
+            "Comment [Allows you to choose your ruins reward]",
+            "Triggers a [Native Tongue full] event <upon entering a [Ancient ruins] tile> <hidden from users>"
+        ]
+    },
 ]

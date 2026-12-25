@@ -1,0 +1,82 @@
+[
+    { // Rekmod Compatibility
+        "name": "Native Tongue full",
+        "presentation": "None",
+        "choices": [
+            {
+                "uniques": [
+                    "Remove [Ancient ruins] improvements from this tile",
+                    "Triggers a [Native Tongue] event"
+                ]
+            }
+        ]
+    },
+    // Pathfinder Native Tongue
+    // Note: limitation of not allowing the last 2 options not implemented yet
+    { // Rekmod Compatibility
+        "name": "Native Tongue",
+        "text": "The [Pathfinder]'s [Native Tongue] allows you to choose an [Ancient ruins] benefit",
+        "presentation": "Alert",
+        "choices": [
+            {
+                "text": "Use this contact with the lost tribe to enhance your [Culture]",
+                "uniques": [
+                    "Gain [20] [Culture] <(modified by game speed)>",
+                    "Only available <after turn number [15]>"
+                ]
+            },
+            {
+                "text": "Convince the lost tribe to become a Worker for your civilization.",
+                "uniques": [
+                    "Free [Worker] appears",
+                    "Unavailable <on [Warlord] difficulty>",
+                    "Unavailable <on [Prince] difficulty>",
+                    "Unavailable <on [King] difficulty>",
+                    "Unavailable <on [Emperor] difficulty>",
+                    "Unavailable <on [Immortal] difficulty>",
+                    "Unavailable <on [Deity] difficulty>",
+                    "Unavailable <on [AI] difficulty>"
+                ]
+            },
+            {
+                "text": "Convince the lost tribe to become a Settler for your civilization",
+                "uniques": [
+                    "Free [Settler] appears",
+                    "Unavailable <on [Warlord] difficulty>",
+                    "Unavailable <on [Prince] difficulty>",
+                    "Unavailable <on [King] difficulty>",
+                    "Unavailable <on [Emperor] difficulty>",
+                    "Unavailable <on [Immortal] difficulty>",
+                    "Unavailable <on [Deity] difficulty>",
+                    "Unavailable <on [AI] difficulty>"
+                ]
+            },
+            {
+                "text": "Convince the remaining population to join one of your cities",
+                "uniques": [
+                    "[+1] population in a random city"
+                ]
+            },
+            {
+                "text": "Trade with the lost tribe for [Gold]",
+                "uniques": [
+                    "Gain [50]-[100] [Gold] <(modified by game speed)>"
+                ]
+            },
+            {
+                "text": "Study their tools to discover a new technology",
+                "uniques": [
+                    "[1] free random researchable Tech(s) from the [Ancient era]"
+                ]
+            },
+            {
+                "text": "Study the lost tribe's religion",
+                "uniques": [
+                    "Only available <when religion is enabled>",
+                    "Gain [20] [Faith] <(modified by game speed)>",
+                    "Only available <after turn number [15]>"
+                ]
+            }
+        ]
+    },
+]
